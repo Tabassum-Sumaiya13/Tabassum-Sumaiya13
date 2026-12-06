@@ -6,7 +6,7 @@
 
 ### About Me
 I'm a CSE undergraduate at United International University with a background in backend software development, AI/ML research in computational biology, and experience in leading & managing multiple projects teams.
-<br>Alongside my academics , since 2021 I have run my own online e-commerce business [**WithLoveByTS**](https://withlove-by-ts-studio.vercel.app/). where I handle customer relationships directly and manage all of its accounts. That side of my work has taught me to communicate clearly, manage expectations, and stay accountable to real people, not just deliverables
+
 
 ---
 ### 🌐 Find me around the web
